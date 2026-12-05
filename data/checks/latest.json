@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T06:16:06Z",
+ "generated": "2026-12-05T06:34:22Z",
  "latest": {
   "pravo-mari-el|russia/mari-el/acts": {
    "attempt": 1,
@@ -12,43 +12,89 @@
     "sampled": 2
    },
    "census": {
-    "checked": 788,
+    "checked": 803,
     "current": 788,
     "gone": 0,
     "held": 788,
     "newest_in_repo": "2026-11-12",
-    "pending": 0,
+    "pending": 15,
     "repo": 788,
-    "source_in_scope": 788
+    "source_in_scope": 803
    },
-   "check_id": "ru-pravo-mari-el-20261204T054034Z",
-   "commits": null,
+   "check_id": "ru-pravo-mari-el-20261205T055628Z",
+   "commits": {
+    "count": 2,
+    "from": "ad0ce8409687c176fe892666d11340badce95f8a",
+    "to": "dce45dfd95421d4ab9036131a16461938165e654"
+   },
    "corpus": "russia/mari-el/acts",
    "error": null,
-   "finished": "2026-12-04T05:40:58Z",
+   "finished": "2026-12-05T05:57:14Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region12: 788 law-type documents listed (every page read); 788 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region12: 803 law-type documents listed (every page read); 788 held here; 15 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "1200202612040019",
+     "1200202612040020",
+     "1200202612040021",
+     "1200202612040022",
+     "1200202612040023",
+     "1200202612040024",
+     "1200202612040025",
+     "1200202612040026",
+     "1200202612040027",
+     "1200202612040028",
+     "1200202612040029",
+     "1200202612040030",
+     "1200202612040031",
+     "1200202612040032",
+     "1200202612040033"
+    ],
     "changed": [],
     "removed": []
    },
-   "requests": 7,
+   "requests": 8,
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "1200202612040019",
+     "1200202612040020",
+     "1200202612040021",
+     "1200202612040022",
+     "1200202612040023",
+     "1200202612040024",
+     "1200202612040025",
+     "1200202612040026",
+     "1200202612040027",
+     "1200202612040028",
+     "1200202612040029",
+     "1200202612040030",
+     "1200202612040031",
+     "1200202612040032",
+     "1200202612040033"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "788 law-type documents in block region12; newest published 2026-11-12",
+   "snapshot": "803 law-type documents in block region12; newest published 2026-12-04",
    "source": "pravo-mari-el",
-   "started": "2026-12-04T05:40:34Z",
+   "started": "2026-12-05T05:56:28Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261205-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +103,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 12,
-    "versions_checked": 116,
+    "versions_checked": 117,
     "versions_differ": 0
    }
   }
