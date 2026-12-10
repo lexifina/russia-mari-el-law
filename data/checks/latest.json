@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:10:54Z",
+ "generated": "2026-12-10T01:06:43Z",
  "latest": {
   "pravo-mari-el|russia/mari-el/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 803,
     "source_in_scope": 803
    },
-   "check_id": "ru-pravo-mari-el-20261209T153755Z",
+   "check_id": "ru-pravo-mari-el-20261210T002828Z",
    "commits": null,
    "corpus": "russia/mari-el/acts",
    "error": null,
-   "finished": "2026-12-09T15:38:21Z",
+   "finished": "2026-12-10T00:29:03Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region12: 803 law-type documents listed (every page read); 803 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "803 law-type documents in block region12; newest published 2026-12-04",
    "source": "pravo-mari-el",
-   "started": "2026-12-09T15:37:55Z",
+   "started": "2026-12-10T00:28:28Z",
    "unexplained": 0,
    "update": {
     "parts": []
