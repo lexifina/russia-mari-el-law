@@ -1,41 +1,25 @@
 {
- "generated": "2026-12-10T01:06:43Z",
+ "generated": "2026-12-11T15:09:00Z",
  "latest": {
   "pravo-mari-el|russia/mari-el/acts": {
-   "attempt": 1,
-   "audit": {
-    "examples": [],
-    "match_neither": 0,
-    "match_new": 2,
-    "match_old": 0,
-    "method": "each sampled entry's own record on the portal (/api/Document?eoNumber=...), its title, number and date signed against the listing's",
-    "sampled": 2
-   },
-   "census": {
-    "checked": 803,
-    "current": 803,
-    "gone": 0,
-    "held": 803,
-    "newest_in_repo": "2026-12-04",
-    "pending": 0,
-    "repo": 803,
-    "source_in_scope": 803
-   },
-   "check_id": "ru-pravo-mari-el-20261210T002828Z",
+   "attempt": 8,
+   "audit": null,
+   "census": {},
+   "check_id": "ru-pravo-mari-el-20261211T150509Z",
    "commits": null,
    "corpus": "russia/mari-el/acts",
-   "error": null,
-   "finished": "2026-12-10T00:29:03Z",
+   "error": "RuntimeError: russia-mari-el-law: the builder's corpus.d could not be copied from the build machine",
+   "finished": "2026-12-11T15:05:11Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region12: 803 law-type documents listed (every page read); 803 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": null,
+   "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 8,
+   "requests": 0,
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -43,23 +27,11 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "803 law-type documents in block region12; newest published 2026-12-04",
+   "snapshot": null,
    "source": "pravo-mari-el",
-   "started": "2026-12-10T00:28:28Z",
+   "started": "2026-12-11T15:05:09Z",
    "unexplained": 0,
-   "update": {
-    "parts": []
-   },
-   "verify": {
-    "cycle_days": 1,
-    "examples": [],
-    "held": 12,
-    "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
-    "ok": true,
-    "swept": 12,
-    "versions_checked": 117,
-    "versions_differ": 0
-   }
+   "verify": null
   }
  },
  "schema": "lexifina-check/1"
