@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-16T15:09:39Z",
+ "generated": "2026-12-17T15:10:54Z",
  "latest": {
   "pravo-mari-el|russia/mari-el/acts": {
-   "attempt": 9,
+   "attempt": 8,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-mari-el-20261216T150505Z",
+   "check_id": "ru-pravo-mari-el-20261217T150529Z",
    "commits": null,
    "corpus": "russia/mari-el/acts",
    "error": "RuntimeError: russia-mari-el-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-16T15:05:06Z",
+   "finished": "2026-12-17T15:05:30Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-mari-el",
-   "started": "2026-12-16T15:05:05Z",
+   "started": "2026-12-17T15:05:29Z",
    "unexplained": 0,
    "verify": null
   }
